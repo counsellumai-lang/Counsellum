@@ -1,26 +1,102 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/*
+  Counsellum brand system.
+  Editorial-luxury legal palette — black / gold / cream. Restrained, high-trust.
+  Tokens here become Tailwind utilities (e.g. --color-ink -> bg-ink/text-ink/border-ink).
+*/
+@theme {
+  /* Ink — dark app chrome */
+  --color-ink: #0e0e0f;
+  --color-ink-panel: #16161a;
+  --color-ink-raised: #1e1e22;
+  --color-ink-line: #2a2a2f;
+
+  /* Cream / paper — light editorial surfaces and documents */
+  --color-cream: #f6f1e7;
+  --color-paper: #fbf8f1;
+  --color-ink-text: #1a1813;
+
+  /* Gold / brass — the single accent */
+  --color-gold: #c6a45c;
+  --color-gold-deep: #b8924a;
+  --color-gold-soft: #d8c089;
+
+  /* Cream text on dark, with muted variants for metadata */
+  --color-cream-text: #ede7d9;
+  --color-cream-muted: #9a9488;
+  --color-cream-faint: #6b665d;
+
+  /* Semantic — restrained, never neon */
+  --color-verified: #6f9b6e; /* CPR accuracy badge — "verified, up to date" */
+  --color-urgent: #c2603f; /* urgent deadline — clay, distinct from gold */
+
+  /* Type families (bound to next/font CSS vars) */
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-plex), ui-monospace, monospace;
+
+  /* Restrained radii — not pill-everything */
+  --radius-xs: 3px;
+  --radius-sm: 5px;
+  --radius-md: 8px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Convenience aliases used across the app */
+@theme {
+  --color-background: var(--color-ink);
+  --color-foreground: var(--color-cream-text);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  body {
+    background: var(--color-ink);
+    color: var(--color-cream-text);
+    font-family: var(--font-sans);
+    /* faint warm grain so flat black never reads as a generic dark template */
+    background-image: radial-gradient(
+      120% 120% at 50% 0%,
+      rgba(198, 164, 92, 0.05) 0%,
+      transparent 55%
+    );
+    background-attachment: fixed;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+
+  /* Thin, refined scrollbar in keeping with the chrome */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-ink-line);
+    border: 3px solid var(--color-ink);
+    border-radius: 6px;
+  }
+  ::selection {
+    background: rgba(198, 164, 92, 0.28);
+    color: var(--color-cream-text);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer utilities {
+  /* Uppercase, tracked micro-label — the legal-document precision cue */
+  .label-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+
+  /* Hairline gold rule, the workhorse divider */
+  .rule-gold {
+    border-color: rgba(198, 164, 92, 0.22);
+  }
 }
