@@ -118,9 +118,6 @@ export function Sidebar() {
         <p className="mt-0.5 text-xs text-cream-faint">
           A. Whitfield · Solicitor
         </p>
-        <span className="mt-3 inline-block label-eyebrow text-gold/60">
-          Prototype build
-        </span>
       </div>
     </aside>
   );

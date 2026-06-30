@@ -29,7 +29,7 @@ const mono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Counsellum — Legal Intelligence",
+  title: "Counsellum · Legal Intelligence",
   description: "Legal intelligence. Simplified.",
 };
 

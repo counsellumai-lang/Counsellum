@@ -2,9 +2,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Counsellum — Legal intelligence. Simplified.",
+  title: "Counsellum · Legal intelligence. Simplified.",
   description:
-    "The calm operating layer for a modern law firm: AI drafting, matters, documents, live CPR deadlines and case law — built for solicitors in England & Wales.",
+    "The calm workspace for a modern law firm: AI drafting, matters, documents, live CPR deadlines and case law, built for solicitors in England & Wales.",
 };
 
 export default function Landing() {
@@ -89,9 +89,8 @@ function Hero() {
           </h1>
           <p className="mt-7 max-w-lg text-lg leading-relaxed text-cream-muted">
             Counsellum brings drafting, matters, documents, deadlines and case
-            law into one calm workspace — so you spend less time on
-            administration and more on the law. Built for solicitors in England
-            &amp; Wales.
+            law into one calm workspace, so the hours go to the law rather than
+            the admin around it. Built for solicitors in England &amp; Wales.
           </p>
           <div className="mt-9 flex flex-wrap items-center gap-4">
             <Link
@@ -108,7 +107,7 @@ function Hero() {
             </Link>
           </div>
           <p className="mt-4 text-xs text-cream-faint">
-            No card required. No commitment — after your trial we shape a package
+            No card required. No commitment. After the trial we shape a package
             around how you actually used it.
           </p>
         </div>
@@ -136,7 +135,7 @@ function Specimen() {
           <span>15 June 2026</span>
         </div>
         <p className="mt-4 text-[0.8125rem] font-semibold underline decoration-ink-text/30 underline-offset-4">
-          Letter before action — Ellison v Brightwater Logistics Ltd
+          Letter before action: Ellison v Brightwater Logistics Ltd
         </p>
         <div className="mt-3 space-y-2.5 text-[0.8125rem] leading-relaxed text-ink-text/85">
           <p>
@@ -170,8 +169,8 @@ function Specimen() {
 /* ─────────────────────── Trust strip ─────────────────────── */
 function TrustStrip() {
   const items = [
-    "Live CPR data — legislation.gov.uk",
-    "Case law — National Archives",
+    "Live CPR data · legislation.gov.uk",
+    "Case law · National Archives",
     "England & Wales, CPR-aligned",
     "UK / EU-hosted, encrypted",
   ];
@@ -194,17 +193,17 @@ function Features() {
     {
       icon: IconDraft,
       title: "Drafting in the firm's voice",
-      body: "Open a matter and the parties, dates and file reference are already there. Produce a letter before action, attendance note or Part 36 offer as a finished document — never a chat window.",
+      body: "Open a matter and the parties, dates and file reference are already there. Produce a letter before action, attendance note or Part 36 offer as a finished document, not a chat window.",
     },
     {
       icon: IconClock,
       title: "Never miss a date",
-      body: "Enter one key date and Counsellum derives the dependent CPR deadlines — each shown with the rule that produced it. A live badge confirms the rules are current against legislation.gov.uk.",
+      body: "Enter one key date and Counsellum calculates the dependent CPR deadlines, each shown with the rule that produced it. A live badge confirms the rules are current against legislation.gov.uk.",
     },
     {
       icon: IconMatter,
       title: "Every file, in order",
-      body: "Matters, clients, notes, documents and a complete activity trail — one calm, searchable place. Drafts file themselves to the right matter, timestamped and attributed.",
+      body: "Matters, clients, notes, documents and a complete activity trail in one searchable place. Drafts file themselves to the right matter, timestamped and attributed.",
     },
     {
       icon: IconScale,
@@ -220,8 +219,8 @@ function Features() {
           One workspace, built around the matter.
         </h2>
         <p className="mt-5 text-lg leading-relaxed text-cream-muted">
-          Not a CRM with an AI tab bolted on. Everything radiates from the
-          matter — the way solicitors already think and work.
+          Not a CRM with an AI tab bolted on. Everything starts from the
+          matter, the way solicitors already think and work.
         </p>
       </div>
 
@@ -252,13 +251,13 @@ function Manifesto() {
         <span className="label-eyebrow text-ink-text/50">Why Counsellum</span>
         <p className="mx-auto mt-7 max-w-3xl font-serif text-3xl leading-[1.3] tracking-tight text-ink-text sm:text-[2.6rem]">
           Lawyers don&apos;t need another system to learn. They need their
-          evenings back — and the quiet confidence that nothing has slipped.
+          evenings back, and the quiet confidence that nothing has slipped.
         </p>
         <div className="mx-auto mt-9 h-px w-16 bg-[rgba(168,132,42,0.5)]" />
         <p className="mx-auto mt-9 max-w-xl text-base leading-relaxed text-ink-text/70">
-          Counsellum is operational infrastructure for legal practice — recovering
-          time and reducing risk, without replacing professional judgment and
-          without forcing your firm to migrate off the tools it already uses.
+          Counsellum gives a practice back its time and lowers its risk, without
+          replacing professional judgment and without forcing your firm off the
+          tools it already uses.
         </p>
       </div>
     </section>
@@ -276,7 +275,7 @@ function Workflow() {
     {
       n: "02",
       title: "Draft and file",
-      body: "Generate correspondence in your house style, then save it to the matter — auto-filed to the right folder and logged.",
+      body: "Generate correspondence in your house style, then save it to the matter. Counsellum files it to the right folder and logs it.",
     },
     {
       n: "03",
@@ -338,7 +337,7 @@ function CallToAction() {
           Built by a barrister, for high-street firms.
         </h2>
         <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-cream-muted">
-          Try Counsellum on your real matters. No card, no commitment — and a
+          Try Counsellum on your real matters. No card, no commitment, and a
           package shaped around how you actually used it.
         </p>
         <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
@@ -388,7 +387,7 @@ function Footer() {
               Sign in
             </Link>
           </div>
-          <span>© 2026 Tecnica Studios · Confidential · counsellum.legal</span>
+          <span>© 2026 Counsellum · Confidential · counsellum.legal</span>
         </div>
       </div>
     </footer>
